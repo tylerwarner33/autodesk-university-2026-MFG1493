@@ -1,5 +1,8 @@
 # Engineering Copilot: Real AI Workflows for Vault, BOMs, and Manufacturing Data
 
+> [!IMPORTANT]
+> **Top-Rated Class for AI at AU 2026.** Read the [announcement on the Autodesk University blog](https://www.autodesk.com/autodesk-university/blog/best-au-2026-awards-top-rated-classes-and-speakers).
+
 ## Learning Objectives
 - Identify practical use cases where AI enhances engineering workflows in Vault environments
 - Design an architecture combining Vault data, APIs, and AI services for real-world scenarios
